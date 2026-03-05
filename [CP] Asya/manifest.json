@@ -1,0 +1,12 @@
+{
+  "Name": "Asya",//这是你的mod名字，写英文
+  "Author": "Isha",//这是作者名，写英文
+  "Version": "0.1.1-beta.1",//mod版本号，测试版可以写Alhpa或Beta
+  "Description": "add newcomers.",//mod内容描述
+  "UniqueID": "Qinyu.Kosek",//这是Mod的唯一ID，一般用作识别mod
+  "MinimumApiVersion": "3.18.1",//smpai的最低版本号
+  "ContentPackFor": {
+	  "UniqueID": "Pathoschild.ContentPatcher",//需要的前置
+	  "MinimumVersion": "1.6.1"//前置的最低版本
+  }
+}
